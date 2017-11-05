@@ -61,31 +61,20 @@ Once you have a HubSpot Test Hub and API key, you can create an ASP.NET MVC appl
 
 1. Ensure that the solution builds. (You may need to use the Nuget Package Manager to adjust versions of some components.)
 1. In the Visual Studio HubSpotIntegrationExample project, from the Controllers folder, open HomeController.cs in the editor.
-1. Replace the existing Index() method with the following code:
+1. Replace the existing Index() method with the following code and substitute the unique HAPIKey (captured previously) in the highlighted area:
 
-`public ActionResult Index()`
-    `{`
-    `var client = new HubSpotClient("bb23c39e-6585-4cf4-bae2-30c1be7dd07d");`
-    `client.Add(new Company`
-        `{`
-        `name = "Ajax Corp Inc.",`
-        `description = "Company description"`
-        `});`
-    `client.Add(new Contact`
-        `{`
-        `firstName = "Joe",`
-        `lastname = "Schmoe",`
-        `address = "123 No Street",`
-        `city = "Somecity",`
-        `state = "YourOwnState",`
-        `zip = "123456",`
-        `company = "Ajax Corp Inc.",`
-        `email = "joe@ajaxcorpinc.net",`
-        `phone = "(705) 555-1212",`
-        `website = "https://github.com/dmitrybakaev/hubspot-rest-client"`
-        `});`
-    `return View();`
-    `}`
+![Controller Index](https://github.com/KenCox/HubSpotMVC/blob/master/GistImages/controllerindex.png)
+
+1. Run the Web page.
+
+### Checking the Contact and Company Inserting in HubSpot
+
+1. In HubSpot, navigate to your trial account as shown in the image below:
+
+1. From the upper left area, click Contacts > Contacts. Note that the contact has been inserted as shown below:
+
+1. From the upper left area, click Contacts, Companies. Confirm that the company has been inserted as shown below:
+
 
 
 
