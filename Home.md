@@ -61,8 +61,11 @@ Once you have a HubSpot Test Hub and API key, you can create an ASP.NET MVC appl
 1. Replace the existing Index() method with the following code:
 
 `        public ActionResult Index()`
+
             `{`
+
             `var client = new HubSpotClient("bb23c39e-6585-4cf4-bae2-30c1be7dd07d");`
+
             `client.Add(new Company`
                 `{`
                 `name = "Ajax Corp Inc.",`
