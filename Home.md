@@ -1,8 +1,10 @@
 # Creating a HubSpot Contact from Microsoft ASP.NET MVC
 [HubSpot](https://www.hubspot.com/) is a popular customer relations management (CRM) platform that offers a REST API for third-party integrations. Trouble is, HubSpot hasn't done a good job of guiding developers through a simple setup and integration scenario. This document provides the simplest steps to get a HubSpot account, create your keys and set up a barebones MVC/HubSpot integration.
 ## Create Your Developer Account on HubSpot
-You can sign up for a free developer account on HubSpot. The developer account is quite limited in that you can work with the API to add Contacts to HubSpot but not actually see a list of those contacts with the HubSpot UI. This was a very confusing waste of time. **What you need is the full-featured trial version of HubSpot**.
-
+You can sign up for a free developer account on HubSpot. The developer account is limited in that you can work with the API to add Contacts to HubSpot but _not actually see a list of those contacts with the HubSpot UI_. This was a very confusing waste of time. **What you need is the full-featured trial version of HubSpot**.
+### Creating a Developer Account
+1. Navigate to https://www.hubspot.com/
+1. In the upper right area, click Get Started
  
 ## Generate Your HubSpot API Key (HAPIkey)
 A HAPIkeys allows your MVC site to use the HubSpot APIs. In this case, we use the Contact and Company API
