@@ -73,31 +73,8 @@ Once you have a HubSpot Test Hub and API key, you can create an ASP.NET MVC appl
 
 1. From the upper left area, click Contacts > Contacts. Note that the contact has been inserted as shown below:
 
-
+![Added Contact](https://github.com/KenCox/HubSpotMVC/blob/master/GistImages/hotspotaddedcontact.png)
 
 1. From the upper left area, click Contacts, Companies. Confirm that the company has been inserted as shown below:
 
-
-
-
-![Marketing Hub](https://github.com/KenCox/HubSpotMVC/blob/master/GistImages/hubspotmarketinggetstarted.png)
-, asking you to create your first application as shown in the image below.
-
-
-![HubSpot Create First Application](https://github.com/KenCox/HubSpotMVC/blob/master/GistImages/hubspotcreatefirstapplication.png)
-
-1. On the Welcome To HubSpot screen click Continue With This Users as shown in the image below:
-
-![HubSpot Continue With User](https://github.com/KenCox/HubSpotMVC/blob/master/GistImages/hubspotcontinuewithuser.png)
-
-### Creating Your First Application
-
-1. On the Applications window, click Create Application. In the pop-up window (shown below), fill in the App name and click Create.
-
-![HubSpot Create App](https://github.com/KenCox/HubSpotMVC/blob/master/GistImages/hubspotmvcintegration.png)
-
-
- 
-## Generate Your HubSpot API Key (HAPIkey)
-A HAPIkeys allows your MVC site to use the HubSpot APIs. In this case, we use the Contact and Company API
-
+![Added Company](https://github.com/KenCox/HubSpotMVC/blob/master/GistImages/hotspotcompanycreated.png)
