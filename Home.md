@@ -9,7 +9,13 @@ You can sign up for a free developer account on HubSpot. The developer account i
 
 ![HubSpot Developer Account](https://github.com/KenCox/HubSpotMVC/blob/master/GistImages/createhubspotdevacct.png)
 
-HubSpot announces that your account is ready and then shifts to the Development screen, asking you to create your first application as shown in the image below.
+HubSpot announces that your account is ready and then shifts to the Development screen
+
+For the purposes of this tutorial, you will not use the development environment. Instead, you set up a free trial HubSpot account.
+1. While still logged in to HubSpot with your developer account, navigate to https://www.hubspot.com/
+1. In the upper right area, click Get Started.
+
+, asking you to create your first application as shown in the image below.
 
 ![HubSpot Create First Application](https://github.com/KenCox/HubSpotMVC/blob/master/GistImages/hubspotcreatefirstapplication.png)
 
