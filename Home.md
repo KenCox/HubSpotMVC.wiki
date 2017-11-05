@@ -56,16 +56,16 @@ Once you have a HubSpot Test Hub and API key, you can create an ASP.NET MVC appl
 1. Unarchive the hubspot-rest-client to your local machine, retaining the folder structure.
 1. In the Visual Studio HubSpotIntegrationExample solution, add the HubSpotRestClient project (Add > Existing Project).
 1. In the Visual Studio HubSpotIntegrationExample project, add a reference to the HubSpotRestClient project.
+
+![Add Reference](https://github.com/KenCox/HubSpotMVC/blob/master/GistImages/HubSpotIntegrationExamplereference.png)
+
 1. Ensure that the solution builds. (You may need to use the Nuget Package Manager to adjust versions of some components.)
 1. In the Visual Studio HubSpotIntegrationExample project, from the Controllers folder, open HomeController.cs in the editor.
 1. Replace the existing Index() method with the following code:
 
 `        public ActionResult Index()`
-
             `{`
-
             `var client = new HubSpotClient("bb23c39e-6585-4cf4-bae2-30c1be7dd07d");`
-
             `client.Add(new Company`
                 `{`
                 `name = "Ajax Corp Inc.",`
@@ -88,7 +88,6 @@ Once you have a HubSpot Test Hub and API key, you can create an ASP.NET MVC appl
             `}`
 
 
-![Add Reference](https://github.com/KenCox/HubSpotMVC/blob/master/GistImages/HubSpotIntegrationExamplereference.png)
 
 ![Marketing Hub](https://github.com/KenCox/HubSpotMVC/blob/master/GistImages/hubspotmarketinggetstarted.png)
 , asking you to create your first application as shown in the image below.
