@@ -71,6 +71,8 @@ Once you have a HubSpot Test Hub and API key, you can create an ASP.NET MVC appl
 
 1. In HubSpot, navigate to your trial account as shown in the image below:
 
+![Navigate to Account](https://github.com/KenCox/HubSpotMVC/blob/master/GistImages/navigatetoaccount.png)
+
 1. From the upper left area, click Contacts > Contacts. Note that the contact has been inserted as shown below:
 
 ![Added Contact](https://github.com/KenCox/HubSpotMVC/blob/master/GistImages/hotspotaddedcontact.png)
