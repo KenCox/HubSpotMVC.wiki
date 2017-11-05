@@ -3,8 +3,10 @@
 ## Create Your Developer Account on HubSpot
 You can sign up for a free developer account on HubSpot. The developer account is limited in that you can work with the API to add Contacts to HubSpot but _not actually see a list of those contacts with the HubSpot UI_. This was a very confusing waste of time. **What you need is the full-featured trial version of HubSpot**.
 ### Creating a Developer Account
-1. Navigate to https://www.hubspot.com/
-1. In the upper right area, click Get Started
+1. Navigate to https://developers.hubspot.com/
+1. In the upper right area, click Create an Account.
+
+1. 
  
 ## Generate Your HubSpot API Key (HAPIkey)
 A HAPIkeys allows your MVC site to use the HubSpot APIs. In this case, we use the Contact and Company API
