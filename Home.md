@@ -21,6 +21,11 @@ HubSpot announces that your account is ready and then shifts to the Development 
 
 ![Create Test Hub ID](https://github.com/KenCox/HubSpotMVC/blob/master/GistImages/hubspottest.png)
 
+The Testing page displays the Test Hub you just created, as shown in the following image:
+
+![Test Hub Created](https://github.com/KenCox/HubSpotMVC/blob/master/GistImages/hubspottestidcreate.png)
+
+1. When the Testing screen displays the Test Hub you just created,
 Started With HubSpot page, locate the Marketing Hub area and click Get Started Free as shown below:
 
 ![Marketing Hub](https://github.com/KenCox/HubSpotMVC/blob/master/GistImages/hubspotmarketinggetstarted.png)
