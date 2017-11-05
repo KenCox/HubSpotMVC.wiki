@@ -55,8 +55,12 @@ Once you have a HubSpot Test Hub and API key, you can create an ASP.NET MVC appl
 1. From GitHub, download the archive of the Visual Studio project from [dmitrybakaev/hubspot-rest-client](https://github.com/dmitrybakaev/hubspot-rest-client/archive/master.zip)
 1. Unarchive the hubspot-rest-client to your local machine, retaining the folder structure.
 1. In the Visual Studio HubSpotIntegrationExample solution, add the HubSpotRestClient project (Add > Existing Project).
-1. In the Visual Studio HubSpotIntegrationExample project, add a reference
+1. In the Visual Studio HubSpotIntegrationExample project, add a reference to the HubSpotRestClient project.
+1. Ensure that the solution builds. (You may need to use the Nuget Package Manager to adjust versions of some components.)
+1. In the Visual Studio HubSpotIntegrationExample project, from the Controllers folder, open HomeController.cs in the editor.
+1. 
 
+![Add Reference](https://github.com/KenCox/HubSpotMVC/blob/master/GistImages/HubSpotIntegrationExamplereference.png)
 
 ![Marketing Hub](https://github.com/KenCox/HubSpotMVC/blob/master/GistImages/hubspotmarketinggetstarted.png)
 , asking you to create your first application as shown in the image below.
