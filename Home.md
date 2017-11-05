@@ -12,6 +12,14 @@ You can sign up for a free developer account on HubSpot. The developer account i
 HubSpot announces that your account is ready and then shifts to the Development screen, asking you to create your first application as shown in the image below.
 
 ![HubSpot Create First Application](https://github.com/KenCox/HubSpotMVC/blob/master/GistImages/hubspotcreatefirstapplication.png)
+
+### Creating Your First Application
+
+1. On the Applications window, click Create Application. In the pop-up window (shown below), fill in the App name and click Create.
+
+![HubSpot Create App](https://github.com/KenCox/HubSpotMVC/blob/master/GistImages/hubspotmvcintegration.png)
+
+
  
 ## Generate Your HubSpot API Key (HAPIkey)
 A HAPIkeys allows your MVC site to use the HubSpot APIs. In this case, we use the Contact and Company API
