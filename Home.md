@@ -32,9 +32,19 @@ The Testing page displays a grid with the Test Hub you just created, as shown in
 ![Profile and Preferences](https://github.com/KenCox/HubSpotMVC/blob/master/GistImages/hubspotintegrations.png)
 
 1. Click Integrations.
+2. On the Integrations screen click HubSpot API Key and then click Generate New Key:
+
+![HubSpot API Key](https://github.com/KenCox/HubSpotMVC/blob/master/GistImages/hotspotgenerateAPIKey.png)
+
+The new HAPIkey appears along with the API Key History as shown below:
+
+![HubSport HAPIKey](https://github.com/KenCox/HubSpotMVC/blob/master/GistImages/hotspotgeneratedHAPIKey.png)
+
+Copy the HAPIKey to a file and save it for use in a following step. **Do not publish your API key publicly**.
 
 ![Marketing Hub](https://github.com/KenCox/HubSpotMVC/blob/master/GistImages/hubspotmarketinggetstarted.png)
 , asking you to create your first application as shown in the image below.
+
 
 ![HubSpot Create First Application](https://github.com/KenCox/HubSpotMVC/blob/master/GistImages/hubspotcreatefirstapplication.png)
 
