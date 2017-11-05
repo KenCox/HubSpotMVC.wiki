@@ -23,7 +23,7 @@ HubSpot announces that your account is ready and then shifts to the Development 
 
 1. On the Welcome To HubSpot screen click Continue With This Users as shown in the image below:
 
-
+![HubSpot Continue With User](https://github.com/KenCox/HubSpotMVC/blob/master/GistImages/hubspotcontinuewithuser.png)
 
 ### Creating Your First Application
 
