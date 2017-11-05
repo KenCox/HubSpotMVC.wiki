@@ -73,6 +73,8 @@ Once you have a HubSpot Test Hub and API key, you can create an ASP.NET MVC appl
 
 1. From the upper left area, click Contacts > Contacts. Note that the contact has been inserted as shown below:
 
+
+
 1. From the upper left area, click Contacts, Companies. Confirm that the company has been inserted as shown below:
 
 
