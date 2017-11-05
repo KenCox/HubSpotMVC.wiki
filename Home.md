@@ -25,7 +25,13 @@ The Testing page displays a grid with the Test Hub you just created, as shown in
 
 ![Test Hub Created](https://github.com/KenCox/HubSpotMVC/blob/master/GistImages/hubspottestidcreate.png)
 
-1. Locate the Marketing Hub area and click Get Started Free as shown below:
+## Generate Your HubSpot API Key
+
+1. Click the Profile and Preferences area in the top right of the screen:
+
+![Profile and Preferences](https://github.com/KenCox/HubSpotMVC/blob/master/GistImages/hubspotintegrations.png)
+
+1. Click Integrations.
 
 ![Marketing Hub](https://github.com/KenCox/HubSpotMVC/blob/master/GistImages/hubspotmarketinggetstarted.png)
 , asking you to create your first application as shown in the image below.
