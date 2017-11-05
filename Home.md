@@ -19,6 +19,7 @@ HubSpot announces that your account is ready and then shifts to the Development 
 1. On the Testing page, near the bottom, click Start testing.
 1. On the Create Test Hub ID pop-up, provide a test hub name (for example, hubspotmvc) and click Create as shown in the image below:
 
+![Create Test Hub ID](https://github.com/KenCox/HubSpotMVC/blob/master/GistImages/hubspottest.png)
 
 Started With HubSpot page, locate the Marketing Hub area and click Get Started Free as shown below:
 
