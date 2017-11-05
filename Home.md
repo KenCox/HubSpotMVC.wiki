@@ -14,10 +14,16 @@ HubSpot announces that your account is ready and then shifts to the Development 
 ## Create a HubSpot Marketing Hub
 1. While still logged in to HubSpot with your developer account, navigate to https://www.hubspot.com/
 1. In the upper right area, click Get Started.
+1. On the Get Started With HubSpot page, locate the Marketing Hub area and click Get Started Free as shown below:
 
+![Marketing Hub](https://github.com/KenCox/HubSpotMVC/blob/master/GistImages/hubspotmarketinggetstarted.png)
 , asking you to create your first application as shown in the image below.
 
 ![HubSpot Create First Application](https://github.com/KenCox/HubSpotMVC/blob/master/GistImages/hubspotcreatefirstapplication.png)
+
+1. On the Welcome To HubSpot screen click Continue With This Users as shown in the image below:
+
+
 
 ### Creating Your First Application
 
