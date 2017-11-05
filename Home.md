@@ -9,10 +9,12 @@ You can sign up for a free developer account on HubSpot. The developer account i
 
 ![HubSpot Developer Account](https://github.com/KenCox/HubSpotMVC/blob/master/GistImages/createhubspotdevacct.png)
 
-HubSpot announces that your account is ready and then shifts to the Development screen. **For the purposes of this tutorial, you will not use the development environment**. Instead, you set up a free trial HubSpot account.
+HubSpot announces that your account is ready and then shifts to the Development screen. **For the purposes of this tutorial, you create a Test Hub.
 
-## Create a HubSpot Marketing Hub
-1. While still logged in to HubSpot with your developer account, navigate to https://www.hubspot.com/
+## Create a HubSpot Test Hub
+1. While still logged in to HubSpot with your developer account, click the Testing menu item at the top left area of the screen as shown in the following image:
+
+
 1. In the upper right area, click Get Started.
 1. On the Get Started With HubSpot page, locate the Marketing Hub area and click Get Started Free as shown below:
 
