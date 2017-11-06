@@ -85,5 +85,6 @@ Once you have a HubSpot Test Hub and API key, you can create an ASP.NET MVC appl
 
 Rather than importing a library to insert the contact and company, you can create the required payload and post it using .NET code in your project.
 
-This example shows a simplified use of the REST API where you build a JSON string containing the properties that you post as a byte array.
+This example shows a simplified use of the REST API where you manually build a JSON string containing the properties that you then post to the REST API as a byte array.
 
+![Post Content to HubSpot](https://github.com/KenCox/HubSpotMVC/blob/master/GistImages/postcontenttohubspot.png)
