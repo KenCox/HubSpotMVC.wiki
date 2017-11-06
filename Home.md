@@ -25,6 +25,8 @@ The Testing page displays a grid with the Test Hub you just created, as shown in
 
 ![Test Hub Created](https://github.com/KenCox/HubSpotMVC/blob/master/GistImages/hubspottestidcreate.png)
 
+4. Click the name of the Test Hub to enter the Marketing Dashboard.
+
 ### Generate Your HubSpot API Key
 
 1. Click the Profile and Preferences area in the top right of the screen:
