@@ -67,7 +67,7 @@ Once you have a HubSpot Test Hub and API key, you can create an ASP.NET MVC appl
 
 8. Run the Web page.
 
-### Checking the Contact and Company Inserting in HubSpot
+### Confirming the Contact and Company Insertion in HubSpot
 
 1. In HubSpot, navigate to your trial account as shown in the image below:
 
@@ -80,3 +80,10 @@ Once you have a HubSpot Test Hub and API key, you can create an ASP.NET MVC appl
 3. From the upper left area, click Contacts, Companies. Confirm that the company has been inserted as shown below:
 
 ![Added Company](https://github.com/KenCox/HubSpotMVC/blob/master/GistImages/hotspotcompanycreated.png)
+
+## Alternative to Using the HubSpotRestClient project
+
+Rather than importing a library to insert the contact and company, you can create the required payload and post it using .NET code in your project.
+
+This example shows a simplified use of the REST API where you build a JSON string containing the properties that you post as a byte array.
+
